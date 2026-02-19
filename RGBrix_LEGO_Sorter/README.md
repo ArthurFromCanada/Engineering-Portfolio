@@ -1,6 +1,6 @@
-TLDR: check the RGBRix One-Pager + RGBrix Image. 
+# TLDR: check the RGBRix One-Pager + RGBrix Image. 
 
-Guide to this folder: 
+But if you have time, follow the guide below: 
 
 1. Overview: RGBRix One-Pager + RGBrix Image
    The pdf summarizes all you need to know about the automatic LEGO sorting device and the image shows you what it looks like. 
