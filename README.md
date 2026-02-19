@@ -1,7 +1,10 @@
 # Engineering Portfolio
 Evidence for engineering design work: CAD, Arduino/RPi, calculations, project management. 
 
-Examples: 
-1. Praxis II and III Projects. 
-2. Future Personal Projects. 
-3. Hardware Hackathon Projects. 
+Feb. 2025 - Apr. 2025: 
+Praxis II Project: RGBrix LEGO Sorter
+
+Jan. 2026 - May. 2026
+Praxis III Project: FireScout Rover. 
+
+Other: Future Personal and Hardware Hackathon Projects. 
