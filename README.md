@@ -7,4 +7,4 @@ Praxis II Project: RGBrix LEGO Sorter
 Jan. 2026 - May. 2026
 Praxis III Project: FireScout Rover. 
 
-Other: Future Personal and Hardware Hackathon Projects. 
+Future: Other Personal and Hardware Hackathon Projects. 
