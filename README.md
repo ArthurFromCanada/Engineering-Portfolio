@@ -85,7 +85,7 @@ RGBrix_LEGO_Sorter/                      → Automated sorting system
 
 ## About Me
 
-Second-year Robotics Engineering student with experience in designing and integrating embedded and electromechanical systems.
+Third-year Robotics Engineering student with experience in designing and integrating embedded and electromechanical systems.
 
 Interested in:
 
